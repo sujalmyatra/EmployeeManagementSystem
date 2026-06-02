@@ -1,125 +1,125 @@
 {
   "Version": 1,
-  "WorkspaceRootPath": "C:\\Users\\ACER\\Downloads\\Design_Pattern_Practicals-master\\Design_Pattern_Practicals-master\\Practical_24\\",
+  "WorkspaceRootPath": "C:\\Users\\ACER\\OneDrive\\Desktop\\EmployeeManagementSystem\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{84374314-D42D-4F24-A59A-204A181D0872}|EmployeeManagementSystem.Tests\\EmployeeManagementSystem.Tests.csproj|c:\\users\\acer\\downloads\\design_pattern_practicals-master\\design_pattern_practicals-master\\practical_24\\employeemanagementsystem.tests\\controllers\\employeescontrollertests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{84374314-D42D-4F24-A59A-204A181D0872}|EmployeeManagementSystem.Tests\\EmployeeManagementSystem.Tests.csproj|c:\\users\\acer\\onedrive\\desktop\\employeemanagementsystem\\employeemanagementsystem.tests\\controllers\\employeescontrollertests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{84374314-D42D-4F24-A59A-204A181D0872}|EmployeeManagementSystem.Tests\\EmployeeManagementSystem.Tests.csproj|solutionrelative:employeemanagementsystem.tests\\controllers\\employeescontrollertests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{84374314-D42D-4F24-A59A-204A181D0872}|EmployeeManagementSystem.Tests\\EmployeeManagementSystem.Tests.csproj|c:\\users\\acer\\downloads\\design_pattern_practicals-master\\design_pattern_practicals-master\\practical_24\\employeemanagementsystem.tests\\globalusings.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{84374314-D42D-4F24-A59A-204A181D0872}|EmployeeManagementSystem.Tests\\EmployeeManagementSystem.Tests.csproj|c:\\users\\acer\\onedrive\\desktop\\employeemanagementsystem\\employeemanagementsystem.tests\\globalusings.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{84374314-D42D-4F24-A59A-204A181D0872}|EmployeeManagementSystem.Tests\\EmployeeManagementSystem.Tests.csproj|solutionrelative:employeemanagementsystem.tests\\globalusings.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{84374314-D42D-4F24-A59A-204A181D0872}|EmployeeManagementSystem.Tests\\EmployeeManagementSystem.Tests.csproj|c:\\users\\acer\\downloads\\design_pattern_practicals-master\\design_pattern_practicals-master\\practical_24\\employeemanagementsystem.tests\\services\\employeeservicetests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{84374314-D42D-4F24-A59A-204A181D0872}|EmployeeManagementSystem.Tests\\EmployeeManagementSystem.Tests.csproj|c:\\users\\acer\\onedrive\\desktop\\employeemanagementsystem\\employeemanagementsystem.tests\\services\\employeeservicetests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{84374314-D42D-4F24-A59A-204A181D0872}|EmployeeManagementSystem.Tests\\EmployeeManagementSystem.Tests.csproj|solutionrelative:employeemanagementsystem.tests\\services\\employeeservicetests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{84374314-D42D-4F24-A59A-204A181D0872}|EmployeeManagementSystem.Tests\\EmployeeManagementSystem.Tests.csproj|c:\\users\\acer\\downloads\\design_pattern_practicals-master\\design_pattern_practicals-master\\practical_24\\employeemanagementsystem.tests\\repositories\\genericrepositorytests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{84374314-D42D-4F24-A59A-204A181D0872}|EmployeeManagementSystem.Tests\\EmployeeManagementSystem.Tests.csproj|c:\\users\\acer\\onedrive\\desktop\\employeemanagementsystem\\employeemanagementsystem.tests\\repositories\\genericrepositorytests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{84374314-D42D-4F24-A59A-204A181D0872}|EmployeeManagementSystem.Tests\\EmployeeManagementSystem.Tests.csproj|solutionrelative:employeemanagementsystem.tests\\repositories\\genericrepositorytests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{84374314-D42D-4F24-A59A-204A181D0872}|EmployeeManagementSystem.Tests\\EmployeeManagementSystem.Tests.csproj|c:\\users\\acer\\downloads\\design_pattern_practicals-master\\design_pattern_practicals-master\\practical_24\\employeemanagementsystem.tests\\employeemanagementsystem.tests.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "AbsoluteMoniker": "D:0:0:{84374314-D42D-4F24-A59A-204A181D0872}|EmployeeManagementSystem.Tests\\EmployeeManagementSystem.Tests.csproj|c:\\users\\acer\\onedrive\\desktop\\employeemanagementsystem\\employeemanagementsystem.tests\\employeemanagementsystem.tests.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
       "RelativeMoniker": "D:0:0:{84374314-D42D-4F24-A59A-204A181D0872}|EmployeeManagementSystem.Tests\\EmployeeManagementSystem.Tests.csproj|solutionrelative:employeemanagementsystem.tests\\employeemanagementsystem.tests.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{C72AA6DE-BCBF-4808-9CBA-F8F3553AB708}|EmployeeManagementSystem.API\\EmployeeManagementSystem.API.csproj|c:\\users\\acer\\downloads\\design_pattern_practicals-master\\design_pattern_practicals-master\\practical_24\\employeemanagementsystem.api\\globalusings.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{C72AA6DE-BCBF-4808-9CBA-F8F3553AB708}|EmployeeManagementSystem.API\\EmployeeManagementSystem.API.csproj|c:\\users\\acer\\onedrive\\desktop\\employeemanagementsystem\\employeemanagementsystem.api\\globalusings.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{C72AA6DE-BCBF-4808-9CBA-F8F3553AB708}|EmployeeManagementSystem.API\\EmployeeManagementSystem.API.csproj|solutionrelative:employeemanagementsystem.api\\globalusings.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{C72AA6DE-BCBF-4808-9CBA-F8F3553AB708}|EmployeeManagementSystem.API\\EmployeeManagementSystem.API.csproj|c:\\users\\acer\\downloads\\design_pattern_practicals-master\\design_pattern_practicals-master\\practical_24\\employeemanagementsystem.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{C72AA6DE-BCBF-4808-9CBA-F8F3553AB708}|EmployeeManagementSystem.API\\EmployeeManagementSystem.API.csproj|c:\\users\\acer\\onedrive\\desktop\\employeemanagementsystem\\employeemanagementsystem.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{C72AA6DE-BCBF-4808-9CBA-F8F3553AB708}|EmployeeManagementSystem.API\\EmployeeManagementSystem.API.csproj|solutionrelative:employeemanagementsystem.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{C72AA6DE-BCBF-4808-9CBA-F8F3553AB708}|EmployeeManagementSystem.API\\EmployeeManagementSystem.API.csproj|c:\\users\\acer\\downloads\\design_pattern_practicals-master\\design_pattern_practicals-master\\practical_24\\employeemanagementsystem.api\\controllers\\employeescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{C72AA6DE-BCBF-4808-9CBA-F8F3553AB708}|EmployeeManagementSystem.API\\EmployeeManagementSystem.API.csproj|c:\\users\\acer\\onedrive\\desktop\\employeemanagementsystem\\employeemanagementsystem.api\\controllers\\employeescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{C72AA6DE-BCBF-4808-9CBA-F8F3553AB708}|EmployeeManagementSystem.API\\EmployeeManagementSystem.API.csproj|solutionrelative:employeemanagementsystem.api\\controllers\\employeescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{05E6DD45-7F8C-44FB-AFD5-2E44F5CD6A8C}|EmployeeManagementSystem.Application\\EmployeeManagementSystem.Application.csproj|c:\\users\\acer\\downloads\\design_pattern_practicals-master\\design_pattern_practicals-master\\practical_24\\employeemanagementsystem.application\\globalusings.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{05E6DD45-7F8C-44FB-AFD5-2E44F5CD6A8C}|EmployeeManagementSystem.Application\\EmployeeManagementSystem.Application.csproj|c:\\users\\acer\\onedrive\\desktop\\employeemanagementsystem\\employeemanagementsystem.application\\globalusings.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{05E6DD45-7F8C-44FB-AFD5-2E44F5CD6A8C}|EmployeeManagementSystem.Application\\EmployeeManagementSystem.Application.csproj|solutionrelative:employeemanagementsystem.application\\globalusings.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{05E6DD45-7F8C-44FB-AFD5-2E44F5CD6A8C}|EmployeeManagementSystem.Application\\EmployeeManagementSystem.Application.csproj|c:\\users\\acer\\downloads\\design_pattern_practicals-master\\design_pattern_practicals-master\\practical_24\\employeemanagementsystem.application\\validators\\updateemployeedtovalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{05E6DD45-7F8C-44FB-AFD5-2E44F5CD6A8C}|EmployeeManagementSystem.Application\\EmployeeManagementSystem.Application.csproj|c:\\users\\acer\\onedrive\\desktop\\employeemanagementsystem\\employeemanagementsystem.application\\validators\\updateemployeedtovalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{05E6DD45-7F8C-44FB-AFD5-2E44F5CD6A8C}|EmployeeManagementSystem.Application\\EmployeeManagementSystem.Application.csproj|solutionrelative:employeemanagementsystem.application\\validators\\updateemployeedtovalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{05E6DD45-7F8C-44FB-AFD5-2E44F5CD6A8C}|EmployeeManagementSystem.Application\\EmployeeManagementSystem.Application.csproj|c:\\users\\acer\\downloads\\design_pattern_practicals-master\\design_pattern_practicals-master\\practical_24\\employeemanagementsystem.application\\validators\\createemployeedtovalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{05E6DD45-7F8C-44FB-AFD5-2E44F5CD6A8C}|EmployeeManagementSystem.Application\\EmployeeManagementSystem.Application.csproj|c:\\users\\acer\\onedrive\\desktop\\employeemanagementsystem\\employeemanagementsystem.application\\validators\\createemployeedtovalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{05E6DD45-7F8C-44FB-AFD5-2E44F5CD6A8C}|EmployeeManagementSystem.Application\\EmployeeManagementSystem.Application.csproj|solutionrelative:employeemanagementsystem.application\\validators\\createemployeedtovalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{05E6DD45-7F8C-44FB-AFD5-2E44F5CD6A8C}|EmployeeManagementSystem.Application\\EmployeeManagementSystem.Application.csproj|c:\\users\\acer\\downloads\\design_pattern_practicals-master\\design_pattern_practicals-master\\practical_24\\employeemanagementsystem.application\\services\\employeeservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{05E6DD45-7F8C-44FB-AFD5-2E44F5CD6A8C}|EmployeeManagementSystem.Application\\EmployeeManagementSystem.Application.csproj|c:\\users\\acer\\onedrive\\desktop\\employeemanagementsystem\\employeemanagementsystem.application\\services\\employeeservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{05E6DD45-7F8C-44FB-AFD5-2E44F5CD6A8C}|EmployeeManagementSystem.Application\\EmployeeManagementSystem.Application.csproj|solutionrelative:employeemanagementsystem.application\\services\\employeeservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{05E6DD45-7F8C-44FB-AFD5-2E44F5CD6A8C}|EmployeeManagementSystem.Application\\EmployeeManagementSystem.Application.csproj|c:\\users\\acer\\downloads\\design_pattern_practicals-master\\design_pattern_practicals-master\\practical_24\\employeemanagementsystem.application\\mappings\\mappingprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{05E6DD45-7F8C-44FB-AFD5-2E44F5CD6A8C}|EmployeeManagementSystem.Application\\EmployeeManagementSystem.Application.csproj|c:\\users\\acer\\onedrive\\desktop\\employeemanagementsystem\\employeemanagementsystem.application\\mappings\\mappingprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{05E6DD45-7F8C-44FB-AFD5-2E44F5CD6A8C}|EmployeeManagementSystem.Application\\EmployeeManagementSystem.Application.csproj|solutionrelative:employeemanagementsystem.application\\mappings\\mappingprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{05E6DD45-7F8C-44FB-AFD5-2E44F5CD6A8C}|EmployeeManagementSystem.Application\\EmployeeManagementSystem.Application.csproj|c:\\users\\acer\\downloads\\design_pattern_practicals-master\\design_pattern_practicals-master\\practical_24\\employeemanagementsystem.application\\interfaces\\iemployeeservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{05E6DD45-7F8C-44FB-AFD5-2E44F5CD6A8C}|EmployeeManagementSystem.Application\\EmployeeManagementSystem.Application.csproj|c:\\users\\acer\\onedrive\\desktop\\employeemanagementsystem\\employeemanagementsystem.application\\interfaces\\iemployeeservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{05E6DD45-7F8C-44FB-AFD5-2E44F5CD6A8C}|EmployeeManagementSystem.Application\\EmployeeManagementSystem.Application.csproj|solutionrelative:employeemanagementsystem.application\\interfaces\\iemployeeservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{05E6DD45-7F8C-44FB-AFD5-2E44F5CD6A8C}|EmployeeManagementSystem.Application\\EmployeeManagementSystem.Application.csproj|c:\\users\\acer\\downloads\\design_pattern_practicals-master\\design_pattern_practicals-master\\practical_24\\employeemanagementsystem.application\\dtos\\updateemployeedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{05E6DD45-7F8C-44FB-AFD5-2E44F5CD6A8C}|EmployeeManagementSystem.Application\\EmployeeManagementSystem.Application.csproj|c:\\users\\acer\\onedrive\\desktop\\employeemanagementsystem\\employeemanagementsystem.application\\dtos\\updateemployeedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{05E6DD45-7F8C-44FB-AFD5-2E44F5CD6A8C}|EmployeeManagementSystem.Application\\EmployeeManagementSystem.Application.csproj|solutionrelative:employeemanagementsystem.application\\dtos\\updateemployeedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{05E6DD45-7F8C-44FB-AFD5-2E44F5CD6A8C}|EmployeeManagementSystem.Application\\EmployeeManagementSystem.Application.csproj|c:\\users\\acer\\downloads\\design_pattern_practicals-master\\design_pattern_practicals-master\\practical_24\\employeemanagementsystem.application\\dtos\\employeeresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{05E6DD45-7F8C-44FB-AFD5-2E44F5CD6A8C}|EmployeeManagementSystem.Application\\EmployeeManagementSystem.Application.csproj|c:\\users\\acer\\onedrive\\desktop\\employeemanagementsystem\\employeemanagementsystem.application\\dtos\\employeeresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{05E6DD45-7F8C-44FB-AFD5-2E44F5CD6A8C}|EmployeeManagementSystem.Application\\EmployeeManagementSystem.Application.csproj|solutionrelative:employeemanagementsystem.application\\dtos\\employeeresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{05E6DD45-7F8C-44FB-AFD5-2E44F5CD6A8C}|EmployeeManagementSystem.Application\\EmployeeManagementSystem.Application.csproj|c:\\users\\acer\\downloads\\design_pattern_practicals-master\\design_pattern_practicals-master\\practical_24\\employeemanagementsystem.application\\dtos\\createemployeedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{05E6DD45-7F8C-44FB-AFD5-2E44F5CD6A8C}|EmployeeManagementSystem.Application\\EmployeeManagementSystem.Application.csproj|c:\\users\\acer\\onedrive\\desktop\\employeemanagementsystem\\employeemanagementsystem.application\\dtos\\createemployeedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{05E6DD45-7F8C-44FB-AFD5-2E44F5CD6A8C}|EmployeeManagementSystem.Application\\EmployeeManagementSystem.Application.csproj|solutionrelative:employeemanagementsystem.application\\dtos\\createemployeedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{90344EA8-A4CB-408A-9075-85F4F4591CC3}|EmployeeManagementSystem\\EmployeeManagementSystem.Domain.csproj|c:\\users\\acer\\downloads\\design_pattern_practicals-master\\design_pattern_practicals-master\\practical_24\\employeemanagementsystem\\globalusings.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{90344EA8-A4CB-408A-9075-85F4F4591CC3}|EmployeeManagementSystem\\EmployeeManagementSystem.Domain.csproj|c:\\users\\acer\\onedrive\\desktop\\employeemanagementsystem\\employeemanagementsystem\\globalusings.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{90344EA8-A4CB-408A-9075-85F4F4591CC3}|EmployeeManagementSystem\\EmployeeManagementSystem.Domain.csproj|solutionrelative:employeemanagementsystem\\globalusings.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{90344EA8-A4CB-408A-9075-85F4F4591CC3}|EmployeeManagementSystem\\EmployeeManagementSystem.Domain.csproj|c:\\users\\acer\\downloads\\design_pattern_practicals-master\\design_pattern_practicals-master\\practical_24\\employeemanagementsystem\\interfaces\\iunitofwork.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{90344EA8-A4CB-408A-9075-85F4F4591CC3}|EmployeeManagementSystem\\EmployeeManagementSystem.Domain.csproj|c:\\users\\acer\\onedrive\\desktop\\employeemanagementsystem\\employeemanagementsystem\\interfaces\\iunitofwork.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{90344EA8-A4CB-408A-9075-85F4F4591CC3}|EmployeeManagementSystem\\EmployeeManagementSystem.Domain.csproj|solutionrelative:employeemanagementsystem\\interfaces\\iunitofwork.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{90344EA8-A4CB-408A-9075-85F4F4591CC3}|EmployeeManagementSystem\\EmployeeManagementSystem.Domain.csproj|c:\\users\\acer\\downloads\\design_pattern_practicals-master\\design_pattern_practicals-master\\practical_24\\employeemanagementsystem\\interfaces\\igenericrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{90344EA8-A4CB-408A-9075-85F4F4591CC3}|EmployeeManagementSystem\\EmployeeManagementSystem.Domain.csproj|c:\\users\\acer\\onedrive\\desktop\\employeemanagementsystem\\employeemanagementsystem\\interfaces\\igenericrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{90344EA8-A4CB-408A-9075-85F4F4591CC3}|EmployeeManagementSystem\\EmployeeManagementSystem.Domain.csproj|solutionrelative:employeemanagementsystem\\interfaces\\igenericrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{90344EA8-A4CB-408A-9075-85F4F4591CC3}|EmployeeManagementSystem\\EmployeeManagementSystem.Domain.csproj|c:\\users\\acer\\downloads\\design_pattern_practicals-master\\design_pattern_practicals-master\\practical_24\\employeemanagementsystem\\enums\\department.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{90344EA8-A4CB-408A-9075-85F4F4591CC3}|EmployeeManagementSystem\\EmployeeManagementSystem.Domain.csproj|c:\\users\\acer\\onedrive\\desktop\\employeemanagementsystem\\employeemanagementsystem\\enums\\department.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{90344EA8-A4CB-408A-9075-85F4F4591CC3}|EmployeeManagementSystem\\EmployeeManagementSystem.Domain.csproj|solutionrelative:employeemanagementsystem\\enums\\department.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{90344EA8-A4CB-408A-9075-85F4F4591CC3}|EmployeeManagementSystem\\EmployeeManagementSystem.Domain.csproj|c:\\users\\acer\\downloads\\design_pattern_practicals-master\\design_pattern_practicals-master\\practical_24\\employeemanagementsystem\\entities\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{90344EA8-A4CB-408A-9075-85F4F4591CC3}|EmployeeManagementSystem\\EmployeeManagementSystem.Domain.csproj|c:\\users\\acer\\onedrive\\desktop\\employeemanagementsystem\\employeemanagementsystem\\entities\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{90344EA8-A4CB-408A-9075-85F4F4591CC3}|EmployeeManagementSystem\\EmployeeManagementSystem.Domain.csproj|solutionrelative:employeemanagementsystem\\entities\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{90344EA8-A4CB-408A-9075-85F4F4591CC3}|EmployeeManagementSystem\\EmployeeManagementSystem.Domain.csproj|c:\\users\\acer\\downloads\\design_pattern_practicals-master\\design_pattern_practicals-master\\practical_24\\employeemanagementsystem\\entities\\baseentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{90344EA8-A4CB-408A-9075-85F4F4591CC3}|EmployeeManagementSystem\\EmployeeManagementSystem.Domain.csproj|c:\\users\\acer\\onedrive\\desktop\\employeemanagementsystem\\employeemanagementsystem\\entities\\baseentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{90344EA8-A4CB-408A-9075-85F4F4591CC3}|EmployeeManagementSystem\\EmployeeManagementSystem.Domain.csproj|solutionrelative:employeemanagementsystem\\entities\\baseentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{B7AAC44B-69C8-43AD-A77E-7D384713E4FC}|EmployeeManagementSystem.Infrastructure\\EmployeeManagementSystem.Infrastructure.csproj|c:\\users\\acer\\downloads\\design_pattern_practicals-master\\design_pattern_practicals-master\\practical_24\\employeemanagementsystem.infrastructure\\globalusings.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{B7AAC44B-69C8-43AD-A77E-7D384713E4FC}|EmployeeManagementSystem.Infrastructure\\EmployeeManagementSystem.Infrastructure.csproj|c:\\users\\acer\\onedrive\\desktop\\employeemanagementsystem\\employeemanagementsystem.infrastructure\\globalusings.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{B7AAC44B-69C8-43AD-A77E-7D384713E4FC}|EmployeeManagementSystem.Infrastructure\\EmployeeManagementSystem.Infrastructure.csproj|solutionrelative:employeemanagementsystem.infrastructure\\globalusings.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{B7AAC44B-69C8-43AD-A77E-7D384713E4FC}|EmployeeManagementSystem.Infrastructure\\EmployeeManagementSystem.Infrastructure.csproj|c:\\users\\acer\\downloads\\design_pattern_practicals-master\\design_pattern_practicals-master\\practical_24\\employeemanagementsystem.infrastructure\\repositories\\unitofwork.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{B7AAC44B-69C8-43AD-A77E-7D384713E4FC}|EmployeeManagementSystem.Infrastructure\\EmployeeManagementSystem.Infrastructure.csproj|c:\\users\\acer\\onedrive\\desktop\\employeemanagementsystem\\employeemanagementsystem.infrastructure\\repositories\\unitofwork.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{B7AAC44B-69C8-43AD-A77E-7D384713E4FC}|EmployeeManagementSystem.Infrastructure\\EmployeeManagementSystem.Infrastructure.csproj|solutionrelative:employeemanagementsystem.infrastructure\\repositories\\unitofwork.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{B7AAC44B-69C8-43AD-A77E-7D384713E4FC}|EmployeeManagementSystem.Infrastructure\\EmployeeManagementSystem.Infrastructure.csproj|c:\\users\\acer\\downloads\\design_pattern_practicals-master\\design_pattern_practicals-master\\practical_24\\employeemanagementsystem.infrastructure\\repositories\\genericrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{B7AAC44B-69C8-43AD-A77E-7D384713E4FC}|EmployeeManagementSystem.Infrastructure\\EmployeeManagementSystem.Infrastructure.csproj|c:\\users\\acer\\onedrive\\desktop\\employeemanagementsystem\\employeemanagementsystem.infrastructure\\repositories\\genericrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{B7AAC44B-69C8-43AD-A77E-7D384713E4FC}|EmployeeManagementSystem.Infrastructure\\EmployeeManagementSystem.Infrastructure.csproj|solutionrelative:employeemanagementsystem.infrastructure\\repositories\\genericrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{B7AAC44B-69C8-43AD-A77E-7D384713E4FC}|EmployeeManagementSystem.Infrastructure\\EmployeeManagementSystem.Infrastructure.csproj|c:\\users\\acer\\downloads\\design_pattern_practicals-master\\design_pattern_practicals-master\\practical_24\\employeemanagementsystem.infrastructure\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{B7AAC44B-69C8-43AD-A77E-7D384713E4FC}|EmployeeManagementSystem.Infrastructure\\EmployeeManagementSystem.Infrastructure.csproj|c:\\users\\acer\\onedrive\\desktop\\employeemanagementsystem\\employeemanagementsystem.infrastructure\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{B7AAC44B-69C8-43AD-A77E-7D384713E4FC}|EmployeeManagementSystem.Infrastructure\\EmployeeManagementSystem.Infrastructure.csproj|solutionrelative:employeemanagementsystem.infrastructure\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{05E6DD45-7F8C-44FB-AFD5-2E44F5CD6A8C}|EmployeeManagementSystem.Application\\EmployeeManagementSystem.Application.csproj|c:\\users\\acer\\downloads\\design_pattern_practicals-master\\design_pattern_practicals-master\\practical_24\\employeemanagementsystem.application\\employeemanagementsystem.application.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "AbsoluteMoniker": "D:0:0:{05E6DD45-7F8C-44FB-AFD5-2E44F5CD6A8C}|EmployeeManagementSystem.Application\\EmployeeManagementSystem.Application.csproj|c:\\users\\acer\\onedrive\\desktop\\employeemanagementsystem\\employeemanagementsystem.application\\employeemanagementsystem.application.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
       "RelativeMoniker": "D:0:0:{05E6DD45-7F8C-44FB-AFD5-2E44F5CD6A8C}|EmployeeManagementSystem.Application\\EmployeeManagementSystem.Application.csproj|solutionrelative:employeemanagementsystem.application\\employeemanagementsystem.application.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{B7AAC44B-69C8-43AD-A77E-7D384713E4FC}|EmployeeManagementSystem.Infrastructure\\EmployeeManagementSystem.Infrastructure.csproj|c:\\users\\acer\\downloads\\design_pattern_practicals-master\\design_pattern_practicals-master\\practical_24\\employeemanagementsystem.infrastructure\\employeemanagementsystem.infrastructure.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "AbsoluteMoniker": "D:0:0:{B7AAC44B-69C8-43AD-A77E-7D384713E4FC}|EmployeeManagementSystem.Infrastructure\\EmployeeManagementSystem.Infrastructure.csproj|c:\\users\\acer\\onedrive\\desktop\\employeemanagementsystem\\employeemanagementsystem.infrastructure\\employeemanagementsystem.infrastructure.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
       "RelativeMoniker": "D:0:0:{B7AAC44B-69C8-43AD-A77E-7D384713E4FC}|EmployeeManagementSystem.Infrastructure\\EmployeeManagementSystem.Infrastructure.csproj|solutionrelative:employeemanagementsystem.infrastructure\\employeemanagementsystem.infrastructure.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{C72AA6DE-BCBF-4808-9CBA-F8F3553AB708}|EmployeeManagementSystem.API\\EmployeeManagementSystem.API.csproj|c:\\users\\acer\\downloads\\design_pattern_practicals-master\\design_pattern_practicals-master\\practical_24\\employeemanagementsystem.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "AbsoluteMoniker": "D:0:0:{C72AA6DE-BCBF-4808-9CBA-F8F3553AB708}|EmployeeManagementSystem.API\\EmployeeManagementSystem.API.csproj|c:\\users\\acer\\onedrive\\desktop\\employeemanagementsystem\\employeemanagementsystem.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
       "RelativeMoniker": "D:0:0:{C72AA6DE-BCBF-4808-9CBA-F8F3553AB708}|EmployeeManagementSystem.API\\EmployeeManagementSystem.API.csproj|solutionrelative:employeemanagementsystem.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
     }
   ],
@@ -136,48 +136,45 @@
               "$type": "Document",
               "DocumentIndex": 3,
               "Title": "GenericRepositoryTests.cs",
-              "DocumentMoniker": "C:\\Users\\ACER\\Downloads\\Design_Pattern_Practicals-master\\Design_Pattern_Practicals-master\\Practical_24\\EmployeeManagementSystem.Tests\\Repositories\\GenericRepositoryTests.cs",
+              "DocumentMoniker": "C:\\Users\\ACER\\OneDrive\\Desktop\\EmployeeManagementSystem\\EmployeeManagementSystem.Tests\\Repositories\\GenericRepositoryTests.cs",
               "RelativeDocumentMoniker": "EmployeeManagementSystem.Tests\\Repositories\\GenericRepositoryTests.cs",
-              "ToolTip": "C:\\Users\\ACER\\Downloads\\Design_Pattern_Practicals-master\\Design_Pattern_Practicals-master\\Practical_24\\EmployeeManagementSystem.Tests\\Repositories\\GenericRepositoryTests.cs",
+              "ToolTip": "C:\\Users\\ACER\\OneDrive\\Desktop\\EmployeeManagementSystem\\EmployeeManagementSystem.Tests\\Repositories\\GenericRepositoryTests.cs",
               "RelativeToolTip": "EmployeeManagementSystem.Tests\\Repositories\\GenericRepositoryTests.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-06-01T17:34:30.172Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-06-01T17:34:30.172Z"
             },
             {
               "$type": "Document",
               "DocumentIndex": 2,
               "Title": "EmployeeServiceTests.cs",
-              "DocumentMoniker": "C:\\Users\\ACER\\Downloads\\Design_Pattern_Practicals-master\\Design_Pattern_Practicals-master\\Practical_24\\EmployeeManagementSystem.Tests\\Services\\EmployeeServiceTests.cs",
+              "DocumentMoniker": "C:\\Users\\ACER\\OneDrive\\Desktop\\EmployeeManagementSystem\\EmployeeManagementSystem.Tests\\Services\\EmployeeServiceTests.cs",
               "RelativeDocumentMoniker": "EmployeeManagementSystem.Tests\\Services\\EmployeeServiceTests.cs",
-              "ToolTip": "C:\\Users\\ACER\\Downloads\\Design_Pattern_Practicals-master\\Design_Pattern_Practicals-master\\Practical_24\\EmployeeManagementSystem.Tests\\Services\\EmployeeServiceTests.cs",
+              "ToolTip": "C:\\Users\\ACER\\OneDrive\\Desktop\\EmployeeManagementSystem\\EmployeeManagementSystem.Tests\\Services\\EmployeeServiceTests.cs",
               "RelativeToolTip": "EmployeeManagementSystem.Tests\\Services\\EmployeeServiceTests.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-06-01T17:34:01.289Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-06-01T17:34:01.289Z"
             },
             {
               "$type": "Document",
               "DocumentIndex": 1,
               "Title": "GlobalUsings.cs",
-              "DocumentMoniker": "C:\\Users\\ACER\\Downloads\\Design_Pattern_Practicals-master\\Design_Pattern_Practicals-master\\Practical_24\\EmployeeManagementSystem.Tests\\GlobalUsings.cs",
+              "DocumentMoniker": "C:\\Users\\ACER\\OneDrive\\Desktop\\EmployeeManagementSystem\\EmployeeManagementSystem.Tests\\GlobalUsings.cs",
               "RelativeDocumentMoniker": "EmployeeManagementSystem.Tests\\GlobalUsings.cs",
-              "ToolTip": "C:\\Users\\ACER\\Downloads\\Design_Pattern_Practicals-master\\Design_Pattern_Practicals-master\\Practical_24\\EmployeeManagementSystem.Tests\\GlobalUsings.cs",
+              "ToolTip": "C:\\Users\\ACER\\OneDrive\\Desktop\\EmployeeManagementSystem\\EmployeeManagementSystem.Tests\\GlobalUsings.cs",
               "RelativeToolTip": "EmployeeManagementSystem.Tests\\GlobalUsings.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-06-01T17:33:38.31Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-06-01T17:33:38.31Z"
             },
             {
               "$type": "Document",
               "DocumentIndex": 0,
               "Title": "EmployeesControllerTests.cs",
-              "DocumentMoniker": "C:\\Users\\ACER\\Downloads\\Design_Pattern_Practicals-master\\Design_Pattern_Practicals-master\\Practical_24\\EmployeeManagementSystem.Tests\\Controllers\\EmployeesControllerTests.cs",
+              "DocumentMoniker": "C:\\Users\\ACER\\OneDrive\\Desktop\\EmployeeManagementSystem\\EmployeeManagementSystem.Tests\\Controllers\\EmployeesControllerTests.cs",
               "RelativeDocumentMoniker": "EmployeeManagementSystem.Tests\\Controllers\\EmployeesControllerTests.cs",
-              "ToolTip": "C:\\Users\\ACER\\Downloads\\Design_Pattern_Practicals-master\\Design_Pattern_Practicals-master\\Practical_24\\EmployeeManagementSystem.Tests\\Controllers\\EmployeesControllerTests.cs",
+              "ToolTip": "C:\\Users\\ACER\\OneDrive\\Desktop\\EmployeeManagementSystem\\EmployeeManagementSystem.Tests\\Controllers\\EmployeesControllerTests.cs",
               "RelativeToolTip": "EmployeeManagementSystem.Tests\\Controllers\\EmployeesControllerTests.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -187,340 +184,314 @@
             {
               "$type": "Document",
               "DocumentIndex": 4,
-              "Title": "EmployeeManagementSystem.Tests",
-              "DocumentMoniker": "C:\\Users\\ACER\\Downloads\\Design_Pattern_Practicals-master\\Design_Pattern_Practicals-master\\Practical_24\\EmployeeManagementSystem.Tests\\EmployeeManagementSystem.Tests.csproj",
+              "Title": "EmployeeManagementSystem.Tests.csproj",
+              "DocumentMoniker": "C:\\Users\\ACER\\OneDrive\\Desktop\\EmployeeManagementSystem\\EmployeeManagementSystem.Tests\\EmployeeManagementSystem.Tests.csproj",
               "RelativeDocumentMoniker": "EmployeeManagementSystem.Tests\\EmployeeManagementSystem.Tests.csproj",
-              "ToolTip": "C:\\Users\\ACER\\Downloads\\Design_Pattern_Practicals-master\\Design_Pattern_Practicals-master\\Practical_24\\EmployeeManagementSystem.Tests\\EmployeeManagementSystem.Tests.csproj",
+              "ToolTip": "C:\\Users\\ACER\\OneDrive\\Desktop\\EmployeeManagementSystem\\EmployeeManagementSystem.Tests\\EmployeeManagementSystem.Tests.csproj",
               "RelativeToolTip": "EmployeeManagementSystem.Tests\\EmployeeManagementSystem.Tests.csproj",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAACEAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
-              "WhenOpened": "2026-06-01T17:33:30.04Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-06-01T17:33:30.04Z"
             },
             {
               "$type": "Document",
               "DocumentIndex": 11,
               "Title": "EmployeeService.cs",
-              "DocumentMoniker": "C:\\Users\\ACER\\Downloads\\Design_Pattern_Practicals-master\\Design_Pattern_Practicals-master\\Practical_24\\EmployeeManagementSystem.Application\\Services\\EmployeeService.cs",
+              "DocumentMoniker": "C:\\Users\\ACER\\OneDrive\\Desktop\\EmployeeManagementSystem\\EmployeeManagementSystem.Application\\Services\\EmployeeService.cs",
               "RelativeDocumentMoniker": "EmployeeManagementSystem.Application\\Services\\EmployeeService.cs",
-              "ToolTip": "C:\\Users\\ACER\\Downloads\\Design_Pattern_Practicals-master\\Design_Pattern_Practicals-master\\Practical_24\\EmployeeManagementSystem.Application\\Services\\EmployeeService.cs",
+              "ToolTip": "C:\\Users\\ACER\\OneDrive\\Desktop\\EmployeeManagementSystem\\EmployeeManagementSystem.Application\\Services\\EmployeeService.cs",
               "RelativeToolTip": "EmployeeManagementSystem.Application\\Services\\EmployeeService.cs",
               "ViewState": "AgIAAC0AAAAAAAAAAAAswEoAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-06-01T15:56:35.688Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-06-01T15:56:35.688Z"
             },
             {
               "$type": "Document",
               "DocumentIndex": 10,
               "Title": "CreateEmployeeDtoValidator.cs",
-              "DocumentMoniker": "C:\\Users\\ACER\\Downloads\\Design_Pattern_Practicals-master\\Design_Pattern_Practicals-master\\Practical_24\\EmployeeManagementSystem.Application\\Validators\\CreateEmployeeDtoValidator.cs",
+              "DocumentMoniker": "C:\\Users\\ACER\\OneDrive\\Desktop\\EmployeeManagementSystem\\EmployeeManagementSystem.Application\\Validators\\CreateEmployeeDtoValidator.cs",
               "RelativeDocumentMoniker": "EmployeeManagementSystem.Application\\Validators\\CreateEmployeeDtoValidator.cs",
-              "ToolTip": "C:\\Users\\ACER\\Downloads\\Design_Pattern_Practicals-master\\Design_Pattern_Practicals-master\\Practical_24\\EmployeeManagementSystem.Application\\Validators\\CreateEmployeeDtoValidator.cs",
+              "ToolTip": "C:\\Users\\ACER\\OneDrive\\Desktop\\EmployeeManagementSystem\\EmployeeManagementSystem.Application\\Validators\\CreateEmployeeDtoValidator.cs",
               "RelativeToolTip": "EmployeeManagementSystem.Application\\Validators\\CreateEmployeeDtoValidator.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-06-01T15:56:38.642Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-06-01T15:56:38.642Z"
             },
             {
               "$type": "Document",
               "DocumentIndex": 9,
               "Title": "UpdateEmployeeDtoValidator.cs",
-              "DocumentMoniker": "C:\\Users\\ACER\\Downloads\\Design_Pattern_Practicals-master\\Design_Pattern_Practicals-master\\Practical_24\\EmployeeManagementSystem.Application\\Validators\\UpdateEmployeeDtoValidator.cs",
+              "DocumentMoniker": "C:\\Users\\ACER\\OneDrive\\Desktop\\EmployeeManagementSystem\\EmployeeManagementSystem.Application\\Validators\\UpdateEmployeeDtoValidator.cs",
               "RelativeDocumentMoniker": "EmployeeManagementSystem.Application\\Validators\\UpdateEmployeeDtoValidator.cs",
-              "ToolTip": "C:\\Users\\ACER\\Downloads\\Design_Pattern_Practicals-master\\Design_Pattern_Practicals-master\\Practical_24\\EmployeeManagementSystem.Application\\Validators\\UpdateEmployeeDtoValidator.cs",
+              "ToolTip": "C:\\Users\\ACER\\OneDrive\\Desktop\\EmployeeManagementSystem\\EmployeeManagementSystem.Application\\Validators\\UpdateEmployeeDtoValidator.cs",
               "RelativeToolTip": "EmployeeManagementSystem.Application\\Validators\\UpdateEmployeeDtoValidator.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAABoAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-06-01T15:56:45.578Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-06-01T15:56:45.578Z"
             },
             {
               "$type": "Document",
               "DocumentIndex": 8,
               "Title": "GlobalUsings.cs",
-              "DocumentMoniker": "C:\\Users\\ACER\\Downloads\\Design_Pattern_Practicals-master\\Design_Pattern_Practicals-master\\Practical_24\\EmployeeManagementSystem.Application\\GlobalUsings.cs",
+              "DocumentMoniker": "C:\\Users\\ACER\\OneDrive\\Desktop\\EmployeeManagementSystem\\EmployeeManagementSystem.Application\\GlobalUsings.cs",
               "RelativeDocumentMoniker": "EmployeeManagementSystem.Application\\GlobalUsings.cs",
-              "ToolTip": "C:\\Users\\ACER\\Downloads\\Design_Pattern_Practicals-master\\Design_Pattern_Practicals-master\\Practical_24\\EmployeeManagementSystem.Application\\GlobalUsings.cs",
+              "ToolTip": "C:\\Users\\ACER\\OneDrive\\Desktop\\EmployeeManagementSystem\\EmployeeManagementSystem.Application\\GlobalUsings.cs",
               "RelativeToolTip": "EmployeeManagementSystem.Application\\GlobalUsings.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-06-01T16:38:34.201Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-06-01T16:38:34.201Z"
             },
             {
               "$type": "Document",
               "DocumentIndex": 7,
               "Title": "EmployeesController.cs",
-              "DocumentMoniker": "C:\\Users\\ACER\\Downloads\\Design_Pattern_Practicals-master\\Design_Pattern_Practicals-master\\Practical_24\\EmployeeManagementSystem.API\\Controllers\\EmployeesController.cs",
+              "DocumentMoniker": "C:\\Users\\ACER\\OneDrive\\Desktop\\EmployeeManagementSystem\\EmployeeManagementSystem.API\\Controllers\\EmployeesController.cs",
               "RelativeDocumentMoniker": "EmployeeManagementSystem.API\\Controllers\\EmployeesController.cs",
-              "ToolTip": "C:\\Users\\ACER\\Downloads\\Design_Pattern_Practicals-master\\Design_Pattern_Practicals-master\\Practical_24\\EmployeeManagementSystem.API\\Controllers\\EmployeesController.cs",
+              "ToolTip": "C:\\Users\\ACER\\OneDrive\\Desktop\\EmployeeManagementSystem\\EmployeeManagementSystem.API\\Controllers\\EmployeesController.cs",
               "RelativeToolTip": "EmployeeManagementSystem.API\\Controllers\\EmployeesController.cs",
               "ViewState": "AgIAAA8AAAAAAAAAAAAkwCoAAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-06-01T15:57:19.052Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-06-01T15:57:19.052Z"
             },
             {
               "$type": "Document",
               "DocumentIndex": 5,
               "Title": "GlobalUsings.cs",
-              "DocumentMoniker": "C:\\Users\\ACER\\Downloads\\Design_Pattern_Practicals-master\\Design_Pattern_Practicals-master\\Practical_24\\EmployeeManagementSystem.API\\GlobalUsings.cs",
+              "DocumentMoniker": "C:\\Users\\ACER\\OneDrive\\Desktop\\EmployeeManagementSystem\\EmployeeManagementSystem.API\\GlobalUsings.cs",
               "RelativeDocumentMoniker": "EmployeeManagementSystem.API\\GlobalUsings.cs",
-              "ToolTip": "C:\\Users\\ACER\\Downloads\\Design_Pattern_Practicals-master\\Design_Pattern_Practicals-master\\Practical_24\\EmployeeManagementSystem.API\\GlobalUsings.cs",
+              "ToolTip": "C:\\Users\\ACER\\OneDrive\\Desktop\\EmployeeManagementSystem\\EmployeeManagementSystem.API\\GlobalUsings.cs",
               "RelativeToolTip": "EmployeeManagementSystem.API\\GlobalUsings.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAeAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-06-01T16:43:11.652Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-06-01T16:43:11.652Z"
             },
             {
               "$type": "Document",
               "DocumentIndex": 6,
               "Title": "Program.cs",
-              "DocumentMoniker": "C:\\Users\\ACER\\Downloads\\Design_Pattern_Practicals-master\\Design_Pattern_Practicals-master\\Practical_24\\EmployeeManagementSystem.API\\Program.cs",
+              "DocumentMoniker": "C:\\Users\\ACER\\OneDrive\\Desktop\\EmployeeManagementSystem\\EmployeeManagementSystem.API\\Program.cs",
               "RelativeDocumentMoniker": "EmployeeManagementSystem.API\\Program.cs",
-              "ToolTip": "C:\\Users\\ACER\\Downloads\\Design_Pattern_Practicals-master\\Design_Pattern_Practicals-master\\Practical_24\\EmployeeManagementSystem.API\\Program.cs",
+              "ToolTip": "C:\\Users\\ACER\\OneDrive\\Desktop\\EmployeeManagementSystem\\EmployeeManagementSystem.API\\Program.cs",
               "RelativeToolTip": "EmployeeManagementSystem.API\\Program.cs",
               "ViewState": "AgIAAAgAAAAAAAAAAAAwwCYAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-06-01T15:24:51.18Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-06-01T15:24:51.18Z"
             },
             {
               "$type": "Document",
               "DocumentIndex": 12,
               "Title": "MappingProfile.cs",
-              "DocumentMoniker": "C:\\Users\\ACER\\Downloads\\Design_Pattern_Practicals-master\\Design_Pattern_Practicals-master\\Practical_24\\EmployeeManagementSystem.Application\\Mappings\\MappingProfile.cs",
+              "DocumentMoniker": "C:\\Users\\ACER\\OneDrive\\Desktop\\EmployeeManagementSystem\\EmployeeManagementSystem.Application\\Mappings\\MappingProfile.cs",
               "RelativeDocumentMoniker": "EmployeeManagementSystem.Application\\Mappings\\MappingProfile.cs",
-              "ToolTip": "C:\\Users\\ACER\\Downloads\\Design_Pattern_Practicals-master\\Design_Pattern_Practicals-master\\Practical_24\\EmployeeManagementSystem.Application\\Mappings\\MappingProfile.cs",
+              "ToolTip": "C:\\Users\\ACER\\OneDrive\\Desktop\\EmployeeManagementSystem\\EmployeeManagementSystem.Application\\Mappings\\MappingProfile.cs",
               "RelativeToolTip": "EmployeeManagementSystem.Application\\Mappings\\MappingProfile.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-06-01T15:56:32.579Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-06-01T15:56:32.579Z"
             },
             {
               "$type": "Document",
               "DocumentIndex": 13,
               "Title": "IEmployeeService.cs",
-              "DocumentMoniker": "C:\\Users\\ACER\\Downloads\\Design_Pattern_Practicals-master\\Design_Pattern_Practicals-master\\Practical_24\\EmployeeManagementSystem.Application\\Interfaces\\IEmployeeService.cs",
+              "DocumentMoniker": "C:\\Users\\ACER\\OneDrive\\Desktop\\EmployeeManagementSystem\\EmployeeManagementSystem.Application\\Interfaces\\IEmployeeService.cs",
               "RelativeDocumentMoniker": "EmployeeManagementSystem.Application\\Interfaces\\IEmployeeService.cs",
-              "ToolTip": "C:\\Users\\ACER\\Downloads\\Design_Pattern_Practicals-master\\Design_Pattern_Practicals-master\\Practical_24\\EmployeeManagementSystem.Application\\Interfaces\\IEmployeeService.cs",
+              "ToolTip": "C:\\Users\\ACER\\OneDrive\\Desktop\\EmployeeManagementSystem\\EmployeeManagementSystem.Application\\Interfaces\\IEmployeeService.cs",
               "RelativeToolTip": "EmployeeManagementSystem.Application\\Interfaces\\IEmployeeService.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-06-01T15:56:29.08Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-06-01T15:56:29.08Z"
             },
             {
               "$type": "Document",
               "DocumentIndex": 14,
               "Title": "UpdateEmployeeDto.cs",
-              "DocumentMoniker": "C:\\Users\\ACER\\Downloads\\Design_Pattern_Practicals-master\\Design_Pattern_Practicals-master\\Practical_24\\EmployeeManagementSystem.Application\\DTOs\\UpdateEmployeeDto.cs",
+              "DocumentMoniker": "C:\\Users\\ACER\\OneDrive\\Desktop\\EmployeeManagementSystem\\EmployeeManagementSystem.Application\\DTOs\\UpdateEmployeeDto.cs",
               "RelativeDocumentMoniker": "EmployeeManagementSystem.Application\\DTOs\\UpdateEmployeeDto.cs",
-              "ToolTip": "C:\\Users\\ACER\\Downloads\\Design_Pattern_Practicals-master\\Design_Pattern_Practicals-master\\Practical_24\\EmployeeManagementSystem.Application\\DTOs\\UpdateEmployeeDto.cs",
+              "ToolTip": "C:\\Users\\ACER\\OneDrive\\Desktop\\EmployeeManagementSystem\\EmployeeManagementSystem.Application\\DTOs\\UpdateEmployeeDto.cs",
               "RelativeToolTip": "EmployeeManagementSystem.Application\\DTOs\\UpdateEmployeeDto.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-06-01T15:56:25.038Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-06-01T15:56:25.038Z"
             },
             {
               "$type": "Document",
               "DocumentIndex": 15,
               "Title": "EmployeeResponseDto.cs",
-              "DocumentMoniker": "C:\\Users\\ACER\\Downloads\\Design_Pattern_Practicals-master\\Design_Pattern_Practicals-master\\Practical_24\\EmployeeManagementSystem.Application\\DTOs\\EmployeeResponseDto.cs",
+              "DocumentMoniker": "C:\\Users\\ACER\\OneDrive\\Desktop\\EmployeeManagementSystem\\EmployeeManagementSystem.Application\\DTOs\\EmployeeResponseDto.cs",
               "RelativeDocumentMoniker": "EmployeeManagementSystem.Application\\DTOs\\EmployeeResponseDto.cs",
-              "ToolTip": "C:\\Users\\ACER\\Downloads\\Design_Pattern_Practicals-master\\Design_Pattern_Practicals-master\\Practical_24\\EmployeeManagementSystem.Application\\DTOs\\EmployeeResponseDto.cs",
+              "ToolTip": "C:\\Users\\ACER\\OneDrive\\Desktop\\EmployeeManagementSystem\\EmployeeManagementSystem.Application\\DTOs\\EmployeeResponseDto.cs",
               "RelativeToolTip": "EmployeeManagementSystem.Application\\DTOs\\EmployeeResponseDto.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-06-01T15:56:23.5Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-06-01T15:56:23.5Z"
             },
             {
               "$type": "Document",
               "DocumentIndex": 16,
               "Title": "CreateEmployeeDto.cs",
-              "DocumentMoniker": "C:\\Users\\ACER\\Downloads\\Design_Pattern_Practicals-master\\Design_Pattern_Practicals-master\\Practical_24\\EmployeeManagementSystem.Application\\DTOs\\CreateEmployeeDto.cs",
+              "DocumentMoniker": "C:\\Users\\ACER\\OneDrive\\Desktop\\EmployeeManagementSystem\\EmployeeManagementSystem.Application\\DTOs\\CreateEmployeeDto.cs",
               "RelativeDocumentMoniker": "EmployeeManagementSystem.Application\\DTOs\\CreateEmployeeDto.cs",
-              "ToolTip": "C:\\Users\\ACER\\Downloads\\Design_Pattern_Practicals-master\\Design_Pattern_Practicals-master\\Practical_24\\EmployeeManagementSystem.Application\\DTOs\\CreateEmployeeDto.cs",
+              "ToolTip": "C:\\Users\\ACER\\OneDrive\\Desktop\\EmployeeManagementSystem\\EmployeeManagementSystem.Application\\DTOs\\CreateEmployeeDto.cs",
               "RelativeToolTip": "EmployeeManagementSystem.Application\\DTOs\\CreateEmployeeDto.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-06-01T15:56:21.822Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-06-01T15:56:21.822Z"
             },
             {
               "$type": "Document",
               "DocumentIndex": 17,
               "Title": "GlobalUsings.cs",
-              "DocumentMoniker": "C:\\Users\\ACER\\Downloads\\Design_Pattern_Practicals-master\\Design_Pattern_Practicals-master\\Practical_24\\EmployeeManagementSystem\\GlobalUsings.cs",
+              "DocumentMoniker": "C:\\Users\\ACER\\OneDrive\\Desktop\\EmployeeManagementSystem\\EmployeeManagementSystem\\GlobalUsings.cs",
               "RelativeDocumentMoniker": "EmployeeManagementSystem\\GlobalUsings.cs",
-              "ToolTip": "C:\\Users\\ACER\\Downloads\\Design_Pattern_Practicals-master\\Design_Pattern_Practicals-master\\Practical_24\\EmployeeManagementSystem\\GlobalUsings.cs",
+              "ToolTip": "C:\\Users\\ACER\\OneDrive\\Desktop\\EmployeeManagementSystem\\EmployeeManagementSystem\\GlobalUsings.cs",
               "RelativeToolTip": "EmployeeManagementSystem\\GlobalUsings.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-06-01T16:34:39.609Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-06-01T16:34:39.609Z"
             },
             {
               "$type": "Document",
               "DocumentIndex": 18,
               "Title": "IUnitOfWork.cs",
-              "DocumentMoniker": "C:\\Users\\ACER\\Downloads\\Design_Pattern_Practicals-master\\Design_Pattern_Practicals-master\\Practical_24\\EmployeeManagementSystem\\Interfaces\\IUnitOfWork.cs",
+              "DocumentMoniker": "C:\\Users\\ACER\\OneDrive\\Desktop\\EmployeeManagementSystem\\EmployeeManagementSystem\\Interfaces\\IUnitOfWork.cs",
               "RelativeDocumentMoniker": "EmployeeManagementSystem\\Interfaces\\IUnitOfWork.cs",
-              "ToolTip": "C:\\Users\\ACER\\Downloads\\Design_Pattern_Practicals-master\\Design_Pattern_Practicals-master\\Practical_24\\EmployeeManagementSystem\\Interfaces\\IUnitOfWork.cs",
+              "ToolTip": "C:\\Users\\ACER\\OneDrive\\Desktop\\EmployeeManagementSystem\\EmployeeManagementSystem\\Interfaces\\IUnitOfWork.cs",
               "RelativeToolTip": "EmployeeManagementSystem\\Interfaces\\IUnitOfWork.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-06-01T15:57:11.735Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-06-01T15:57:11.735Z"
             },
             {
               "$type": "Document",
               "DocumentIndex": 19,
               "Title": "IGenericRepository.cs",
-              "DocumentMoniker": "C:\\Users\\ACER\\Downloads\\Design_Pattern_Practicals-master\\Design_Pattern_Practicals-master\\Practical_24\\EmployeeManagementSystem\\Interfaces\\IGenericRepository.cs",
+              "DocumentMoniker": "C:\\Users\\ACER\\OneDrive\\Desktop\\EmployeeManagementSystem\\EmployeeManagementSystem\\Interfaces\\IGenericRepository.cs",
               "RelativeDocumentMoniker": "EmployeeManagementSystem\\Interfaces\\IGenericRepository.cs",
-              "ToolTip": "C:\\Users\\ACER\\Downloads\\Design_Pattern_Practicals-master\\Design_Pattern_Practicals-master\\Practical_24\\EmployeeManagementSystem\\Interfaces\\IGenericRepository.cs",
+              "ToolTip": "C:\\Users\\ACER\\OneDrive\\Desktop\\EmployeeManagementSystem\\EmployeeManagementSystem\\Interfaces\\IGenericRepository.cs",
               "RelativeToolTip": "EmployeeManagementSystem\\Interfaces\\IGenericRepository.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-06-01T15:57:10.501Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-06-01T15:57:10.501Z"
             },
             {
               "$type": "Document",
               "DocumentIndex": 20,
               "Title": "Department.cs",
-              "DocumentMoniker": "C:\\Users\\ACER\\Downloads\\Design_Pattern_Practicals-master\\Design_Pattern_Practicals-master\\Practical_24\\EmployeeManagementSystem\\Enums\\Department.cs",
+              "DocumentMoniker": "C:\\Users\\ACER\\OneDrive\\Desktop\\EmployeeManagementSystem\\EmployeeManagementSystem\\Enums\\Department.cs",
               "RelativeDocumentMoniker": "EmployeeManagementSystem\\Enums\\Department.cs",
-              "ToolTip": "C:\\Users\\ACER\\Downloads\\Design_Pattern_Practicals-master\\Design_Pattern_Practicals-master\\Practical_24\\EmployeeManagementSystem\\Enums\\Department.cs",
+              "ToolTip": "C:\\Users\\ACER\\OneDrive\\Desktop\\EmployeeManagementSystem\\EmployeeManagementSystem\\Enums\\Department.cs",
               "RelativeToolTip": "EmployeeManagementSystem\\Enums\\Department.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-06-01T15:57:07.656Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-06-01T15:57:07.656Z"
             },
             {
               "$type": "Document",
               "DocumentIndex": 21,
               "Title": "Employee.cs",
-              "DocumentMoniker": "C:\\Users\\ACER\\Downloads\\Design_Pattern_Practicals-master\\Design_Pattern_Practicals-master\\Practical_24\\EmployeeManagementSystem\\Entities\\Employee.cs",
+              "DocumentMoniker": "C:\\Users\\ACER\\OneDrive\\Desktop\\EmployeeManagementSystem\\EmployeeManagementSystem\\Entities\\Employee.cs",
               "RelativeDocumentMoniker": "EmployeeManagementSystem\\Entities\\Employee.cs",
-              "ToolTip": "C:\\Users\\ACER\\Downloads\\Design_Pattern_Practicals-master\\Design_Pattern_Practicals-master\\Practical_24\\EmployeeManagementSystem\\Entities\\Employee.cs",
+              "ToolTip": "C:\\Users\\ACER\\OneDrive\\Desktop\\EmployeeManagementSystem\\EmployeeManagementSystem\\Entities\\Employee.cs",
               "RelativeToolTip": "EmployeeManagementSystem\\Entities\\Employee.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-06-01T15:56:15.049Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-06-01T15:56:15.049Z"
             },
             {
               "$type": "Document",
               "DocumentIndex": 22,
               "Title": "BaseEntity.cs",
-              "DocumentMoniker": "C:\\Users\\ACER\\Downloads\\Design_Pattern_Practicals-master\\Design_Pattern_Practicals-master\\Practical_24\\EmployeeManagementSystem\\Entities\\BaseEntity.cs",
+              "DocumentMoniker": "C:\\Users\\ACER\\OneDrive\\Desktop\\EmployeeManagementSystem\\EmployeeManagementSystem\\Entities\\BaseEntity.cs",
               "RelativeDocumentMoniker": "EmployeeManagementSystem\\Entities\\BaseEntity.cs",
-              "ToolTip": "C:\\Users\\ACER\\Downloads\\Design_Pattern_Practicals-master\\Design_Pattern_Practicals-master\\Practical_24\\EmployeeManagementSystem\\Entities\\BaseEntity.cs",
+              "ToolTip": "C:\\Users\\ACER\\OneDrive\\Desktop\\EmployeeManagementSystem\\EmployeeManagementSystem\\Entities\\BaseEntity.cs",
               "RelativeToolTip": "EmployeeManagementSystem\\Entities\\BaseEntity.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-06-01T15:56:12.956Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-06-01T15:56:12.956Z"
             },
             {
               "$type": "Document",
               "DocumentIndex": 23,
               "Title": "GlobalUsings.cs",
-              "DocumentMoniker": "C:\\Users\\ACER\\Downloads\\Design_Pattern_Practicals-master\\Design_Pattern_Practicals-master\\Practical_24\\EmployeeManagementSystem.Infrastructure\\GlobalUsings.cs",
+              "DocumentMoniker": "C:\\Users\\ACER\\OneDrive\\Desktop\\EmployeeManagementSystem\\EmployeeManagementSystem.Infrastructure\\GlobalUsings.cs",
               "RelativeDocumentMoniker": "EmployeeManagementSystem.Infrastructure\\GlobalUsings.cs",
-              "ToolTip": "C:\\Users\\ACER\\Downloads\\Design_Pattern_Practicals-master\\Design_Pattern_Practicals-master\\Practical_24\\EmployeeManagementSystem.Infrastructure\\GlobalUsings.cs",
+              "ToolTip": "C:\\Users\\ACER\\OneDrive\\Desktop\\EmployeeManagementSystem\\EmployeeManagementSystem.Infrastructure\\GlobalUsings.cs",
               "RelativeToolTip": "EmployeeManagementSystem.Infrastructure\\GlobalUsings.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAA6AAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-06-01T16:36:36.848Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-06-01T16:36:36.848Z"
             },
             {
               "$type": "Document",
               "DocumentIndex": 24,
               "Title": "UnitOfWork.cs",
-              "DocumentMoniker": "C:\\Users\\ACER\\Downloads\\Design_Pattern_Practicals-master\\Design_Pattern_Practicals-master\\Practical_24\\EmployeeManagementSystem.Infrastructure\\Repositories\\UnitOfWork.cs",
+              "DocumentMoniker": "C:\\Users\\ACER\\OneDrive\\Desktop\\EmployeeManagementSystem\\EmployeeManagementSystem.Infrastructure\\Repositories\\UnitOfWork.cs",
               "RelativeDocumentMoniker": "EmployeeManagementSystem.Infrastructure\\Repositories\\UnitOfWork.cs",
-              "ToolTip": "C:\\Users\\ACER\\Downloads\\Design_Pattern_Practicals-master\\Design_Pattern_Practicals-master\\Practical_24\\EmployeeManagementSystem.Infrastructure\\Repositories\\UnitOfWork.cs",
+              "ToolTip": "C:\\Users\\ACER\\OneDrive\\Desktop\\EmployeeManagementSystem\\EmployeeManagementSystem.Infrastructure\\Repositories\\UnitOfWork.cs",
               "RelativeToolTip": "EmployeeManagementSystem.Infrastructure\\Repositories\\UnitOfWork.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-06-01T15:55:55.982Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-06-01T15:55:55.982Z"
             },
             {
               "$type": "Document",
               "DocumentIndex": 25,
               "Title": "GenericRepository.cs",
-              "DocumentMoniker": "C:\\Users\\ACER\\Downloads\\Design_Pattern_Practicals-master\\Design_Pattern_Practicals-master\\Practical_24\\EmployeeManagementSystem.Infrastructure\\Repositories\\GenericRepository.cs",
+              "DocumentMoniker": "C:\\Users\\ACER\\OneDrive\\Desktop\\EmployeeManagementSystem\\EmployeeManagementSystem.Infrastructure\\Repositories\\GenericRepository.cs",
               "RelativeDocumentMoniker": "EmployeeManagementSystem.Infrastructure\\Repositories\\GenericRepository.cs",
-              "ToolTip": "C:\\Users\\ACER\\Downloads\\Design_Pattern_Practicals-master\\Design_Pattern_Practicals-master\\Practical_24\\EmployeeManagementSystem.Infrastructure\\Repositories\\GenericRepository.cs",
+              "ToolTip": "C:\\Users\\ACER\\OneDrive\\Desktop\\EmployeeManagementSystem\\EmployeeManagementSystem.Infrastructure\\Repositories\\GenericRepository.cs",
               "RelativeToolTip": "EmployeeManagementSystem.Infrastructure\\Repositories\\GenericRepository.cs",
               "ViewState": "AgIAAAQAAAAAAAAAAAAYwB0AAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-06-01T15:56:01.124Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-06-01T15:56:01.124Z"
             },
             {
               "$type": "Document",
               "DocumentIndex": 26,
               "Title": "AppDbContext.cs",
-              "DocumentMoniker": "C:\\Users\\ACER\\Downloads\\Design_Pattern_Practicals-master\\Design_Pattern_Practicals-master\\Practical_24\\EmployeeManagementSystem.Infrastructure\\Data\\AppDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\ACER\\OneDrive\\Desktop\\EmployeeManagementSystem\\EmployeeManagementSystem.Infrastructure\\Data\\AppDbContext.cs",
               "RelativeDocumentMoniker": "EmployeeManagementSystem.Infrastructure\\Data\\AppDbContext.cs",
-              "ToolTip": "C:\\Users\\ACER\\Downloads\\Design_Pattern_Practicals-master\\Design_Pattern_Practicals-master\\Practical_24\\EmployeeManagementSystem.Infrastructure\\Data\\AppDbContext.cs",
+              "ToolTip": "C:\\Users\\ACER\\OneDrive\\Desktop\\EmployeeManagementSystem\\EmployeeManagementSystem.Infrastructure\\Data\\AppDbContext.cs",
               "RelativeToolTip": "EmployeeManagementSystem.Infrastructure\\Data\\AppDbContext.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-06-01T15:56:05.355Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-06-01T15:56:05.355Z"
             },
             {
               "$type": "Document",
               "DocumentIndex": 27,
-              "Title": "EmployeeManagementSystem.Application",
-              "DocumentMoniker": "C:\\Users\\ACER\\Downloads\\Design_Pattern_Practicals-master\\Design_Pattern_Practicals-master\\Practical_24\\EmployeeManagementSystem.Application\\EmployeeManagementSystem.Application.csproj",
+              "Title": "EmployeeManagementSystem.Application.csproj",
+              "DocumentMoniker": "C:\\Users\\ACER\\OneDrive\\Desktop\\EmployeeManagementSystem\\EmployeeManagementSystem.Application\\EmployeeManagementSystem.Application.csproj",
               "RelativeDocumentMoniker": "EmployeeManagementSystem.Application\\EmployeeManagementSystem.Application.csproj",
-              "ToolTip": "C:\\Users\\ACER\\Downloads\\Design_Pattern_Practicals-master\\Design_Pattern_Practicals-master\\Practical_24\\EmployeeManagementSystem.Application\\EmployeeManagementSystem.Application.csproj",
+              "ToolTip": "C:\\Users\\ACER\\OneDrive\\Desktop\\EmployeeManagementSystem\\EmployeeManagementSystem.Application\\EmployeeManagementSystem.Application.csproj",
               "RelativeToolTip": "EmployeeManagementSystem.Application\\EmployeeManagementSystem.Application.csproj",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
-              "WhenOpened": "2026-06-01T16:01:02.186Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-06-01T16:01:02.186Z"
             },
             {
               "$type": "Document",
               "DocumentIndex": 28,
-              "Title": "EmployeeManagementSystem.Infrastructure",
-              "DocumentMoniker": "C:\\Users\\ACER\\Downloads\\Design_Pattern_Practicals-master\\Design_Pattern_Practicals-master\\Practical_24\\EmployeeManagementSystem.Infrastructure\\EmployeeManagementSystem.Infrastructure.csproj",
+              "Title": "EmployeeManagementSystem.Infrastructure.csproj",
+              "DocumentMoniker": "C:\\Users\\ACER\\OneDrive\\Desktop\\EmployeeManagementSystem\\EmployeeManagementSystem.Infrastructure\\EmployeeManagementSystem.Infrastructure.csproj",
               "RelativeDocumentMoniker": "EmployeeManagementSystem.Infrastructure\\EmployeeManagementSystem.Infrastructure.csproj",
-              "ToolTip": "C:\\Users\\ACER\\Downloads\\Design_Pattern_Practicals-master\\Design_Pattern_Practicals-master\\Practical_24\\EmployeeManagementSystem.Infrastructure\\EmployeeManagementSystem.Infrastructure.csproj",
+              "ToolTip": "C:\\Users\\ACER\\OneDrive\\Desktop\\EmployeeManagementSystem\\EmployeeManagementSystem.Infrastructure\\EmployeeManagementSystem.Infrastructure.csproj",
               "RelativeToolTip": "EmployeeManagementSystem.Infrastructure\\EmployeeManagementSystem.Infrastructure.csproj",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
-              "WhenOpened": "2026-06-01T16:01:29.427Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-06-01T16:01:29.427Z"
             },
             {
               "$type": "Document",
               "DocumentIndex": 29,
               "Title": "appsettings.json",
-              "DocumentMoniker": "C:\\Users\\ACER\\Downloads\\Design_Pattern_Practicals-master\\Design_Pattern_Practicals-master\\Practical_24\\EmployeeManagementSystem.API\\appsettings.json",
+              "DocumentMoniker": "C:\\Users\\ACER\\OneDrive\\Desktop\\EmployeeManagementSystem\\EmployeeManagementSystem.API\\appsettings.json",
               "RelativeDocumentMoniker": "EmployeeManagementSystem.API\\appsettings.json",
-              "ToolTip": "C:\\Users\\ACER\\Downloads\\Design_Pattern_Practicals-master\\Design_Pattern_Practicals-master\\Practical_24\\EmployeeManagementSystem.API\\appsettings.json",
+              "ToolTip": "C:\\Users\\ACER\\OneDrive\\Desktop\\EmployeeManagementSystem\\EmployeeManagementSystem.API\\appsettings.json",
               "RelativeToolTip": "EmployeeManagementSystem.API\\appsettings.json",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAABpAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
-              "WhenOpened": "2026-06-01T15:59:05.601Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-06-01T15:59:05.601Z"
             }
           ]
         }
